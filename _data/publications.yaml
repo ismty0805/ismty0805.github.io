@@ -18,6 +18,7 @@ papers:
     # abbr: H2RB
     authors: "<a href='https://junhyeong-park.me/'>Junhyeong Park</a>, <a href='https://alinlab.kaist.ac.kr/members.html'>Wook Jung</a>, <b><u>Taeyoung Kim</u></b>, <a href='https://huiwon-jang.github.io/'>Huiwon Jang</a>, <a href='https://alinlab.kaist.ac.kr/shin.html'>Jinwoo Shin</a>"
     venue: "CoRL 2026 Workshop on Scaling Human2Robot"
+    highlight: "Oral Presentation"
     selected: n
 
   - title: "RoboAlign: Learning Test-Time Reasoning for Language-Action Alignment in Vision-Language-Action Models"
