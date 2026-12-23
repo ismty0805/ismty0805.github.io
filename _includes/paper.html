@@ -7,9 +7,8 @@
   <p><b>{{ include.paper.venue }}</b></p>
   {% endif %}
   {% if include.paper.venue2 %}
-  <p>{{ include.paper.venue2 }}</p>
-  {% endif %}
-  {% if include.paper.highlight %}
+  <p>{{ include.paper.venue2 }}{% if include.paper.highlight %}, <span style="color: #d32f2f; font-weight: 600;">{{ include.paper.highlight }}</span>{% endif %}</p>
+  {% elsif include.paper.highlight %}
   <p style="color: #d32f2f; font-weight: 600;">{{ include.paper.highlight }}</p>
   {% endif %}
   <div class="paper-buttons">
