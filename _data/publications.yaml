@@ -4,6 +4,7 @@ papers:
     authors: "<b><u>Taeyoung Kim</u></b>, <a href='https://joonyeongs.github.io/'>Junyoung Sung</a>, <a href='https://arunos728.github.io/'>Heeseung Kwon</a>, <a href='https://www.linkedin.com/in/minseop-kim-255ba02b2/?locale=en'>Minseop Kim</a>, <a href='https://alinlab.kaist.ac.kr/shin.html'>Jinwoo Shin</a>"
     venue: "Preprint"
     paper_pdf: "https://arxiv.org/abs/2610.36624"
+    project_page: "https://ismty0805.github.io/mogap/"
     selected: y
 
   - title: "PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models"
@@ -17,12 +18,13 @@ papers:
   - title: "Human-to-Robot Transfer via Bridging Representation and Action Space in VLAs"
     # abbr: H2RB
     authors: "<a href='https://junhyeong-park.me/'>Junhyeong Park</a>, <a href='https://alinlab.kaist.ac.kr/members.html'>Wook Jung</a>, <b><u>Taeyoung Kim</u></b>, <a href='https://huiwon-jang.github.io/'>Huiwon Jang</a>, <a href='https://alinlab.kaist.ac.kr/shin.html'>Jinwoo Shin</a>"
-    venue: "CoRL 2026 Workshop on Scaling Human2Robot"
+    venue: "ICLR 2027"
+    venue2: "CoRL 2026 Workshop on Scaling Human2Robot"
     highlight: "Oral Presentation"
     paper_pdf: "https://arxiv.org/abs/2611.04391"
     project_page: "https://junhyeong-park.me/h2rb/"
     code: "https://github.com/jun-brro/h2rb-code"
-    selected: n
+    selected: y
 
   - title: "RoboAlign: Learning Test-Time Reasoning for Language-Action Alignment in Vision-Language-Action Models"
     # abbr: RoboAlign

@@ -1,7 +1,14 @@
 <div class="paper">
   <p class="title"><b>{{ include.paper.title }}</b></p>
   <p>{{ include.paper.authors }}</p>
-  <p><i>{{ include.paper.venue }}</i></p>
+  {% if include.paper.venue == "Preprint" %}
+  <p>{{ include.paper.venue }}</p>
+  {% else %}
+  <p><b>{{ include.paper.venue }}</b></p>
+  {% endif %}
+  {% if include.paper.venue2 %}
+  <p>{{ include.paper.venue2 }}</p>
+  {% endif %}
   {% if include.paper.highlight %}
   <p style="color: #d32f2f; font-weight: 600;">{{ include.paper.highlight }}</p>
   {% endif %}
